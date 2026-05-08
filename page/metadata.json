@@ -1,0 +1,6 @@
+{
+  "name": "SOBAR - Auditoría de Contratos IA",
+  "description": "Sistema de Observación y Búsqueda de Anomalías en Recursos (SOBAR). Agente de IA para detectar opacidad y corrupción en contratos públicos de Colombia SECOP II.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

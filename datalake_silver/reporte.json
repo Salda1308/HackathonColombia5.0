@@ -1,0 +1,88 @@
+{
+  "constant": {
+    "1": "reversion",
+    "2": "origen_de_los_recursos",
+    "3": "recursos_propios_alcald_as_gobernaciones_y_resguardos_ind_genas_",
+    "4": "nombre_ordenador_de_pago",
+    "5": "tipo_de_documento_ordenador_de_pago",
+    "6": "n_mero_de_documento_ordenador_de_pago",
+    "7": "documentos_tipo",
+    "8": "descripcion_documentos_tipo"
+  },
+  "correlated": {
+    "1": "codigo_proveedor",
+    "2": "destino_gasto",
+    "3": "duraci_n_del_contrato",
+    "4": "es_pyme",
+    "5": "estado_contrato",
+    "6": "habilita_pago_adelantado",
+    "7": "justificacion_modalidad_de",
+    "8": "modalidad_de_contratacion",
+    "9": "nacionalidad_representante_legal",
+    "10": "nit_entidad",
+    "11": "orden",
+    "12": "pilares_del_acuerdo",
+    "13": "puntos_del_acuerdo",
+    "14": "saldo_cdp",
+    "15": "sector",
+    "16": "tipo_de_contrato",
+    "17": "tipo_de_documento_ordenador_del_gasto",
+    "18": "tipo_de_documento_supervisor",
+    "19": "tipodocproveedor",
+    "20": "valor_de_pago_adelantado",
+    "21": "valor_del_contrato",
+    "22": "valor_facturado",
+    "23": "valor_pagado",
+    "24": "valor_pendiente_de",
+    "25": "valor_pendiente_de_ejecucion",
+    "26": "valor_pendiente_de_pago"
+  },
+  "imbalanced": {
+    "1": "rama",
+    "2": "tipodocproveedor",
+    "3": "es_grupo",
+    "4": "obligaci_n_ambiental",
+    "5": "obligaciones_postconsumo",
+    "6": "valor_amortizado",
+    "7": "espostconflicto",
+    "8": "puntos_del_acuerdo",
+    "9": "pilares_del_acuerdo",
+    "10": "nacionalidad_representante_legal",
+    "11": "tipo_de_documento_ordenador_del_gasto"
+  },
+  "missing": {
+    "1": "fecha_de_firma",
+    "2": "fecha_de_inicio_del_contrato",
+    "3": "fecha_de_fin_del_contrato",
+    "4": "ultima_actualizacion",
+    "5": "fecha_inicio_liquidacion",
+    "6": "fecha_fin_liquidacion",
+    "7": "fecha_de_notificaci_n_de_prorrogaci_n"
+  },
+  "skewed": {
+    "1": "valor_del_contrato",
+    "2": "valor_de_pago_adelantado",
+    "3": "valor_facturado",
+    "4": "valor_pendiente_de_pago",
+    "5": "valor_pagado",
+    "6": "valor_pendiente_de",
+    "7": "valor_pendiente_de_ejecucion",
+    "8": "saldo_cdp"
+  },
+  "unique": {
+    "1": "id_contrato"
+  },
+  "zeros": {
+    "1": "valor_del_contrato",
+    "2": "valor_de_pago_adelantado",
+    "3": "valor_facturado",
+    "4": "valor_pendiente_de_pago",
+    "5": "valor_pagado",
+    "6": "valor_pendiente_de",
+    "7": "valor_pendiente_de_ejecucion",
+    "8": "saldo_cdp",
+    "9": "saldo_vigencia",
+    "10": "dias_adicionados",
+    "11": "codigo_proveedor"
+  }
+}
